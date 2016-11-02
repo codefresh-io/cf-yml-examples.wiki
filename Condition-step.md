@@ -13,5 +13,5 @@ step-name:
     - name: "Execute for 'master' branch"
       condition: "'${{CF_BRANCH}}' == 'master'"
 ```
-
+[Condition Syntax](https://docs.codefresh.io/docs/condition-syntax)
 [Codefresh Example](https://github.com/codefresh-io/cf-yml-examples/tree/condition-step)
